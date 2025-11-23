@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoppingCartService", "ShoppingCartService\ShoppingCartService.csproj", "{5C64C09C-77BD-4A99-96F6-1CC3913FA8EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoppingCartService.Test", "ShoppingCartService.Test\ShoppingCartService.Test.csproj", "{F7608DBB-82EC-409F-A20F-7A4E5E9F2DDE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C64C09C-77BD-4A99-96F6-1CC3913FA8EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C64C09C-77BD-4A99-96F6-1CC3913FA8EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C64C09C-77BD-4A99-96F6-1CC3913FA8EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C64C09C-77BD-4A99-96F6-1CC3913FA8EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7608DBB-82EC-409F-A20F-7A4E5E9F2DDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7608DBB-82EC-409F-A20F-7A4E5E9F2DDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7608DBB-82EC-409F-A20F-7A4E5E9F2DDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7608DBB-82EC-409F-A20F-7A4E5E9F2DDE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1B54B29-9959-4EBC-AF6F-4115EBE0E627}
+	EndGlobalSection
+EndGlobal
